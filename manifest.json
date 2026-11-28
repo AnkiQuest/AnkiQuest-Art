@@ -3,6 +3,16 @@
   "masters": [
     {
       "companion": "aki",
+      "pose": "abandoned",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "aki/abandoned.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "aki",
       "pose": "achievement",
       "kind": "picture",
       "framing": "full_body",
@@ -77,6 +87,16 @@
       "kind": "picture",
       "framing": "full_body",
       "file": "aki/comeback.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "aki",
+      "pose": "dead",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "aki/dead.png",
       "licence": "AGPL-3.0-or-later",
       "origin": "ankiquest",
       "author": "AnkiQuest"
