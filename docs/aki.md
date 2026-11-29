@@ -6,6 +6,9 @@ OpenAI's image-generation tool and approved by the project owner. production
 prompts are recorded beside this document. the PNG originals have transparent
 backgrounds and are approximately 1280 × 1280 pixels.
 
+The [days-away pose record](aki-days-away-2026-11/README.md) covers Aki's
+Abandoned and Dead masters.
+
 ## where Aki appears
 
 - website and installed web-app branding: navigation, sign-in, favicon and icon.
