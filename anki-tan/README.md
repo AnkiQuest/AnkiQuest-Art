@@ -29,11 +29,11 @@ icons. The masters:
 | neglected | generated | `chibi/asleep.png` |
 | abandoned | [generated](../docs/anki-tan-away-2026-11-26/README.md) | falls back |
 | welcome | `hopeful.png` | falls back |
-| review | falls back | falls back |
-| streak_legend | falls back | `chibi/asleep.png` |
-| streak_milestone | falls back | `chibi/asleep.png` |
-| hurt | falls back | `chibi/asleep.png` |
-| dead | falls back | `chibi/asleep.png` |
+| review | [Generation record](../docs/anki-tan-remaining-poses-2026-11/README.md) | falls back |
+| streak_legend | [Generation record](../docs/anki-tan-remaining-poses-2026-11/README.md) | `chibi/asleep.png` |
+| streak_milestone | [Generation record](../docs/anki-tan-remaining-poses-2026-11/README.md) | `chibi/asleep.png` |
+| hurt | [Generation record](../docs/anki-tan-remaining-poses-2026-11/README.md) | `chibi/asleep.png` |
+| dead | [Generation record](../docs/anki-tan-remaining-poses-2026-11/README.md) | `chibi/asleep.png` |
 
 `chibi/asleep.png` is pack `sprite/idle/anki-tan_idle_0013.png`, the
 neutral standing chibi; `manifest.json` names it for each of those poses.
@@ -76,3 +76,5 @@ See the generation records for the
 [frozen launcher icons](../archive/docs/frozen-launcher-icons-2026-11-24/README.md).
 The generated chibi frozen bust is in
 [`../archive/anki-tan/chibi/`](../archive/anki-tan/README.md).
+
+[Generation record](../docs/anki-tan-remaining-poses-2026-11/README.md) for the new full-body masters.

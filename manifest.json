@@ -373,6 +373,216 @@
     },
     {
       "companion": "anki_tan",
+      "pose": "achievement",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/achievement.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "at_risk",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/at_risk.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "backlog",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/backlog.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "challenge",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/challenge.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "challenge_lost",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/challenge_lost.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "challenge_won",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/challenge_won.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "comeback",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/comeback.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "goal",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/goal.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "level_up",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/level_up.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "minimum",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/minimum.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "nudge",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/nudge.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "place_1",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/place_1.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "place_2",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/place_2.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "place_3",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "anki-tan/place_3.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "streak_legend",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "anki-tan/streak_legend.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "streak_milestone",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "anki-tan/streak_milestone.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "dead",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "anki-tan/dead.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "review",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "anki-tan/review.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "hurt",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "anki-tan/hurt.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "leech_defeated",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "anki-tan/leech_defeated.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
+      "pose": "winner",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "anki-tan/winner.png",
+      "licence": "CC-BY-SA-4.0",
+      "origin": "derivative",
+      "author": "Shigeyuki"
+    },
+    {
+      "companion": "anki_tan",
       "pose": "abandoned",
       "kind": "extension",
       "framing": "full_body",
