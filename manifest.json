@@ -710,6 +710,186 @@
     },
     {
       "companion": "ankilope",
+      "pose": "achievement",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "ankilope/achievement.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "at_risk",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "ankilope/at_risk.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "comeback",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "ankilope/comeback.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "goal",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "ankilope/goal.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "level_up",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "ankilope/level_up.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "minimum",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "ankilope/minimum.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "frozen_2",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "ankilope/frozen_2.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "frozen_3",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "ankilope/frozen_3.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "streak_hot",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "ankilope/streak_hot.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "streak_blazing",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "ankilope/streak_blazing.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "streak_legend",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "ankilope/streak_legend.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "streak_milestone",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "ankilope/streak_milestone.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "abandoned",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "ankilope/abandoned.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "dead",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "ankilope/dead.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "review",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "ankilope/review.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "hurt",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "ankilope/hurt.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "leech_defeated",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "ankilope/leech_defeated.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
+      "pose": "winner",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "ankilope/winner.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "ankilope",
       "pose": "asleep",
       "kind": "core",
       "framing": "full_body",
