@@ -990,6 +990,276 @@
     },
     {
       "companion": "cow",
+      "pose": "achievement",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/achievement.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "at_risk",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/at_risk.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "backlog",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/backlog.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "challenge",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/challenge.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "challenge_lost",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/challenge_lost.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "challenge_won",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/challenge_won.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "comeback",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/comeback.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "goal",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/goal.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "level_up",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/level_up.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "minimum",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/minimum.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "nudge",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/nudge.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "place_1",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/place_1.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "place_2",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/place_2.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "place_3",
+      "kind": "picture",
+      "framing": "full_body",
+      "file": "cow/place_3.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "frozen_2",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/frozen_2.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "frozen_3",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/frozen_3.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "streak_hot",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/streak_hot.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "streak_blazing",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/streak_blazing.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "streak_legend",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/streak_legend.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "streak_milestone",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/streak_milestone.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "abandoned",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/abandoned.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "dead",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/dead.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "welcome",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/welcome.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "review",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/review.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "hurt",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/hurt.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "leech_defeated",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/leech_defeated.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
+      "pose": "winner",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "cow/winner.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "cow",
       "pose": "asleep",
       "kind": "core",
       "framing": "full_body",
