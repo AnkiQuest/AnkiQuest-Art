@@ -128,3 +128,5 @@ text to wrap, preserve clear space and retain player avatars and names.
 Native Android assets ship with the companion Android change, so the app does
 not require a network request to display Aki. no review weights, permissions,
 scoring, notification timing or user preferences are changed by this branding.
+
+[Generation record](aki-remaining-poses-2026-11/README.md) for the new full-body masters.

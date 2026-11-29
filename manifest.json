@@ -183,6 +183,16 @@
     },
     {
       "companion": "aki",
+      "pose": "hurt",
+      "kind": "extension",
+      "framing": "full_body",
+      "file": "aki/hurt.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "aki",
       "pose": "icon_frozen",
       "kind": "picture",
       "framing": "headshot",
