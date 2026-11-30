@@ -854,11 +854,10 @@
       "pose": "frozen",
       "kind": "core",
       "framing": "full_body",
-      "file": "anki-tan/chibi/asleep.png",
+      "file": "anki-tan/chibi/frozen.png",
       "licence": "CC-BY-SA-4.0",
-      "origin": "shigeyuki",
-      "author": "Shigeyuki",
-      "pack": "sprite/idle/anki-tan_idle_0013.png"
+      "origin": "derivative",
+      "author": "AnkiQuest, after Shigeyuki"
     },
     {
       "companion": "anki_tan_chibi",
