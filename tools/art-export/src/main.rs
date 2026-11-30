@@ -79,6 +79,19 @@ mod tests {
     }
 
     #[test]
+    fn used_freezes_show_day_one() {
+        let manifest = Manifest::read(&masters::root()).unwrap();
+        for companion in ["aki", "ankilope", "cow", "anki_tan"] {
+            let frozen = manifest.master(companion, "frozen").unwrap();
+            assert_eq!(
+                manifest.master(companion, "freeze_used"),
+                Some(frozen),
+                "{companion}"
+            );
+        }
+    }
+
+    #[test]
     fn every_export_names_a_master_outside_the_archive() {
         let root = masters::root();
         let manifest = Manifest::read(&root).unwrap();

@@ -39,3 +39,10 @@ bytes. Commits are AnkiQuest-Server's.
 | File | Original path | Pose now | SHA-256 |
 |---|---|---|---|
 | `cards/ankilope-celebrate.png` | `assets/cards/ankilope-celebrate.png` | `ankilope/happy.png` | 8bec8fffe46e79f501c726d761a59f4926048bf910b11178c6b9fe188cd82672 |
+
+## Picture shown after a freeze
+
+[`retired/freeze-used.png`](retired/freeze-used.png) was `ankilope/freeze_used.png` in Art-18.
+The first open after a freeze now shows `ankilope/frozen.png`.
+
+SHA-256 `7c2db3d3ae078a5b46dbf85a66f789aaea307e90cfd5b7ad1c6c3bed4b4a8bd6`.

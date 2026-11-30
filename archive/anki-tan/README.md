@@ -50,3 +50,10 @@ bytes. CC BY-SA 4.0 under [LICENSE](LICENSE).
 |---|---|---|---|
 | `addon/anki_tan_sleeping.png` | `addon/art/anki_tan_sleeping.png` | `anki-tan/asleep.png` | 384b17d8ba43944d734dda8071553669e6e1afaac43499bc9866eb60578c5769 |
 | `addon/anki_tan_neglected-three-blue-stars.png` | `addon/art/anki_tan_neglected.png` | `anki-tan/neglected.png` | d3a1ec4c5fa784358b04bd7b32a05a0e1040296dfec42a70df4c6eb83c5a4ab1 |
+
+## Picture shown after a freeze
+
+[`retired/freeze-used.png`](retired/freeze-used.png) was `anki-tan/freeze_used.png` in Art-18.
+The first open after a freeze now shows `anki-tan/frozen.png`.
+
+SHA-256 `b4754dfb93b0da9fab4686f7f57f4de99c8c98d7a325dc805c1c237152fc9cea`.
