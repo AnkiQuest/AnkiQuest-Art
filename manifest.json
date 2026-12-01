@@ -1827,6 +1827,16 @@
       "origin": "shigeyuki",
       "author": "Shigeyuki",
       "pack": "sticker/ankitan_lets_study.png"
+    },
+    {
+      "companion": "quest_chan",
+      "pose": "face",
+      "kind": "core",
+      "framing": "headshot",
+      "file": "quest-chan/face.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
     }
   ],
   "shared": [
@@ -1844,11 +1854,6 @@
     }
   ],
   "missing": [
-    {
-      "companion": "quest_chan",
-      "pose": "face",
-      "issue": "https://github.com/AnkiQuest/AnkiQuest-Art/issues/15"
-    },
     {
       "companion": "quest_chan",
       "pose": "asleep",
