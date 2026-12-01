@@ -1,6 +1,6 @@
 # Quest-chan’s core poses
 
-The [approved face](../../quest-chan/face.png) supplied the hair, clasp
+The [first high-bun face](../../quest-chan/first-design/face.png) supplied the hair, clasp
 and scarf for two full-body happy poses. The walking wave adds a teal
 field vest, rolled cream sleeves, rust trousers, walking boots and a
 leather satchel. This is the outfit reference for the other core poses.

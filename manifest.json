@@ -2642,6 +2642,166 @@
         "origin": "derivative",
         "author": "AnkiQuest, after Shigeyuki",
         "licence": "CC-BY-SA-4.0"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "face",
+        "file": "archive/quest-chan/first-design/face.png",
+        "replaced_by": "quest-chan/face.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "happy",
+        "file": "archive/quest-chan/first-design/happy.png",
+        "replaced_by": "quest-chan/happy.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "asleep",
+        "file": "archive/quest-chan/first-design/asleep.png",
+        "replaced_by": "quest-chan/asleep.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "streak",
+        "file": "archive/quest-chan/first-design/streak.png",
+        "replaced_by": "quest-chan/streak.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "sad",
+        "file": "archive/quest-chan/first-design/sad.png",
+        "replaced_by": "quest-chan/sad.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "hopeful",
+        "file": "archive/quest-chan/first-design/hopeful.png",
+        "replaced_by": "quest-chan/hopeful.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "frozen",
+        "file": "archive/quest-chan/first-design/frozen.png",
+        "replaced_by": "quest-chan/frozen.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "neglected",
+        "file": "archive/quest-chan/first-design/neglected.png",
+        "replaced_by": "quest-chan/neglected.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan_chibi",
+        "pose": "face",
+        "file": "archive/quest-chan/chibi/first-design/face.png",
+        "replaced_by": "quest-chan/chibi/face.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan_chibi",
+        "pose": "happy",
+        "file": "archive/quest-chan/chibi/first-design/happy.png",
+        "replaced_by": "quest-chan/chibi/happy.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan_chibi",
+        "pose": "asleep",
+        "file": "archive/quest-chan/chibi/first-design/asleep.png",
+        "replaced_by": "quest-chan/chibi/asleep.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan_chibi",
+        "pose": "streak",
+        "file": "archive/quest-chan/chibi/first-design/streak.png",
+        "replaced_by": "quest-chan/chibi/streak.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan_chibi",
+        "pose": "sad",
+        "file": "archive/quest-chan/chibi/first-design/sad.png",
+        "replaced_by": "quest-chan/chibi/sad.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan_chibi",
+        "pose": "hopeful",
+        "file": "archive/quest-chan/chibi/first-design/hopeful.png",
+        "replaced_by": "quest-chan/chibi/hopeful.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan_chibi",
+        "pose": "frozen",
+        "file": "archive/quest-chan/chibi/first-design/frozen.png",
+        "replaced_by": "quest-chan/chibi/frozen.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan_chibi",
+        "pose": "neglected",
+        "file": "archive/quest-chan/chibi/first-design/neglected.png",
+        "replaced_by": "quest-chan/chibi/neglected.png",
+        "note": "The initial high-bun design, before Quest-chan received squared glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
       }
     ],
     "pack": {

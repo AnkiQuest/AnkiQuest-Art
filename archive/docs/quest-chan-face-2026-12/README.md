@@ -15,4 +15,4 @@ Alpha values below 5 were cleared after resampling. The
 [measurements](measurements.json) record the source and master hashes
 and visible bounds.
 
-Original AnkiQuest artwork, licensed under [AGPL-3.0-or-later](../../LICENSE).
+Original AnkiQuest artwork, licensed under [AGPL-3.0-or-later](../../../LICENSE).
