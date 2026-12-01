@@ -1830,6 +1830,16 @@
     },
     {
       "companion": "quest_chan",
+      "pose": "asleep",
+      "kind": "core",
+      "framing": "full_body",
+      "file": "quest-chan/asleep.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "quest_chan",
       "pose": "face",
       "kind": "core",
       "framing": "headshot",
@@ -1840,10 +1850,70 @@
     },
     {
       "companion": "quest_chan",
+      "pose": "frozen",
+      "kind": "core",
+      "framing": "full_body",
+      "file": "quest-chan/frozen.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "quest_chan",
       "pose": "happy",
       "kind": "core",
       "framing": "full_body",
       "file": "quest-chan/happy.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "quest_chan",
+      "pose": "hopeful",
+      "kind": "core",
+      "framing": "full_body",
+      "file": "quest-chan/hopeful.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "quest_chan",
+      "pose": "neglected",
+      "kind": "core",
+      "framing": "full_body",
+      "file": "quest-chan/neglected.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "quest_chan",
+      "pose": "sad",
+      "kind": "core",
+      "framing": "full_body",
+      "file": "quest-chan/sad.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "quest_chan",
+      "pose": "streak",
+      "kind": "core",
+      "framing": "full_body",
+      "file": "quest-chan/streak.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
+    },
+    {
+      "companion": "quest_chan_chibi",
+      "pose": "face",
+      "kind": "core",
+      "framing": "headshot",
+      "file": "quest-chan/chibi/face.png",
       "licence": "AGPL-3.0-or-later",
       "origin": "ankiquest",
       "author": "AnkiQuest"
@@ -1864,41 +1934,6 @@
     }
   ],
   "missing": [
-    {
-      "companion": "quest_chan",
-      "pose": "asleep",
-      "issue": "https://github.com/AnkiQuest/AnkiQuest-Art/issues/15"
-    },
-    {
-      "companion": "quest_chan",
-      "pose": "streak",
-      "issue": "https://github.com/AnkiQuest/AnkiQuest-Art/issues/15"
-    },
-    {
-      "companion": "quest_chan",
-      "pose": "sad",
-      "issue": "https://github.com/AnkiQuest/AnkiQuest-Art/issues/15"
-    },
-    {
-      "companion": "quest_chan",
-      "pose": "hopeful",
-      "issue": "https://github.com/AnkiQuest/AnkiQuest-Art/issues/15"
-    },
-    {
-      "companion": "quest_chan",
-      "pose": "frozen",
-      "issue": "https://github.com/AnkiQuest/AnkiQuest-Art/issues/15"
-    },
-    {
-      "companion": "quest_chan",
-      "pose": "neglected",
-      "issue": "https://github.com/AnkiQuest/AnkiQuest-Art/issues/15"
-    },
-    {
-      "companion": "quest_chan_chibi",
-      "pose": "face",
-      "issue": "https://github.com/AnkiQuest/AnkiQuest-Art/issues/15"
-    },
     {
       "companion": "quest_chan_chibi",
       "pose": "asleep",

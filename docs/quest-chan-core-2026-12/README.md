@@ -14,3 +14,15 @@ The [happy review sheet](happy-review.png) shows the standing and walking
 waves on both themes and at 64 pixels. The
 [prompts](happy-prompts.md) and [measurements](happy-measurements.json)
 record the two sources and the finished masters.
+
+The [core review sheet](review.png) shows all eight full-size poses on
+light and dark backgrounds, including a 64-pixel preview of each. The
+sleeping pose uses the satchel for a pillow. The streak pose carries a
+small flame, and the frozen pose uses an icy-blue quilt. The other
+three drawings distinguish a missed day, a hopeful start and time away
+through Quest-chan's posture and expression.
+
+The [six pose prompts](prompts.md) record both candidates for each
+drawing. Their [measurements](measurements.json) identify the chosen
+sources and masters. During framing, isolated alpha specks around the
+figures were removed. The flame and other pose details were retained.

@@ -16,6 +16,7 @@ this repository, so no code repository checks in art.
 | `anki-tan/` | Anki-tan's masters (companion id `anki_tan`). |
 | `anki-tan/chibi/` | Anki-tan chibi's masters (companion id `anki_tan_chibi`). |
 | [`quest-chan/`](quest-chan/README.md) | Quest-chan's masters and design references (companion id `quest_chan`). |
+| [`quest-chan/chibi/`](quest-chan/chibi/README.md) | Quest-chan chibi's masters (companion id `quest_chan_chibi`). |
 | `duo/` | Pictures of more than one companion: `friends.png`, Aki and Ankilope. |
 | `archive/` | Pictures that are no longer masters; never exported to a client, released whole for the gallery ([README](archive/README.md)). |
 | `docs/` | Generation records, prompts, measurements and review sheets. |
