@@ -1837,6 +1837,16 @@
       "licence": "AGPL-3.0-or-later",
       "origin": "ankiquest",
       "author": "AnkiQuest"
+    },
+    {
+      "companion": "quest_chan",
+      "pose": "happy",
+      "kind": "core",
+      "framing": "full_body",
+      "file": "quest-chan/happy.png",
+      "licence": "AGPL-3.0-or-later",
+      "origin": "ankiquest",
+      "author": "AnkiQuest"
     }
   ],
   "shared": [
@@ -1857,11 +1867,6 @@
     {
       "companion": "quest_chan",
       "pose": "asleep",
-      "issue": "https://github.com/AnkiQuest/AnkiQuest-Art/issues/15"
-    },
-    {
-      "companion": "quest_chan",
-      "pose": "happy",
       "issue": "https://github.com/AnkiQuest/AnkiQuest-Art/issues/15"
     },
     {
