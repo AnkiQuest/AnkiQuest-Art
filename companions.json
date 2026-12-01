@@ -3,7 +3,7 @@
   "companions": [
     { "id": "aki", "name": "Aki" },
     { "id": "ankilope", "name": "Ankilope" },
-    { "id": "cow", "name": "Bluma" },
+    { "id": "bluma", "name": "Bluma" },
     { "id": "anki_tan", "name": "Anki-tan", "notice": "anki-tan/LICENSE" }
   ]
 }

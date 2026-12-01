@@ -353,6 +353,21 @@ mod tests {
     }
 
     #[test]
+    fn bluma_uses_one_pack_id_and_master_directory() {
+        let root = masters::root();
+        let catalogue = read_companions(&root).unwrap();
+        let ids: Vec<_> = catalogue
+            .companions
+            .iter()
+            .filter(|companion| companion.name == "Bluma")
+            .map(|companion| companion.id.as_str())
+            .collect();
+        assert_eq!(ids, ["bluma"]);
+        let manifest = Manifest::read(&root).unwrap();
+        assert_eq!(manifest.master("bluma", "face"), Some("bluma/face.png"));
+    }
+
+    #[test]
     fn every_listed_companion_has_its_core_poses() {
         let root = masters::root();
         let manifest = Manifest::read(&root).unwrap();

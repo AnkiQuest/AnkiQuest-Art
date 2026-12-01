@@ -1,6 +1,6 @@
 # Bluma
 
-Canonical core masters for companion id `cow`: face, asleep, happy,
+Canonical core masters for companion id `bluma`: face, asleep, happy,
 streak, sad, hopeful, frozen and neglected. All are 1254 px transparent
 PNGs. They were first committed as AnkiQuest-Server's `static/bluma/`
 (asleep as `sleeping.png`, happy as `celebrate.png`); the archive kept

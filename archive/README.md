@@ -20,7 +20,7 @@ candidates that never became masters.
   LICENSE.
 - `anki-tan-pack/`: the rest of Shigeyuki's Anki-tan asset pack; see its
   README. CC BY-SA 4.0 under its LICENSE.
-- `cow/`: in `addon/` the add-on's hand-made Bluma copies from before
+- `bluma/`: in `addon/` the add-on's hand-made Bluma copies from before
   `export-addon-art`; see its README.
 - Aki's and Ankilope's share cards from AnkiQuest-Server's
   `assets/cards/`, hand-made before the cards were exported, moved to
@@ -49,16 +49,16 @@ files are in this repository's history.
 | `aki/cards/aki-streak.png` | `aki/streak.png` | 512 px copy |
 | `aki/cards/aki-winner.png` | `aki/winner.png` | 512 px copy |
 | `ankilope/cards/ankilope-celebrate.png` | `ankilope/happy.png` | 512 px copy |
-| `cow/celebrate.png` | `cow/happy.png` | same bytes |
-| `cow/face.png` | `cow/face.png` | same bytes |
-| `cow/frozen.png` | `cow/frozen.png` | same bytes |
-| `cow/hopeful.png` | `cow/hopeful.png` | same bytes |
-| `cow/neglected.png` | `cow/neglected.png` | same bytes |
-| `cow/sad.png` | `cow/sad.png` | same bytes |
-| `cow/sleeping.png` | `cow/asleep.png` | same bytes |
-| `cow/streak.png` | `cow/streak.png` | same bytes |
-| `cow/addon/bluma_celebrate.png` | `cow/happy.png` | 256 px copy |
-| `cow/addon/bluma_sleeping.png` | `cow/asleep.png` | 256 px copy |
+| `cow/celebrate.png` | `bluma/happy.png` | same bytes |
+| `cow/face.png` | `bluma/face.png` | same bytes |
+| `cow/frozen.png` | `bluma/frozen.png` | same bytes |
+| `cow/hopeful.png` | `bluma/hopeful.png` | same bytes |
+| `cow/neglected.png` | `bluma/neglected.png` | same bytes |
+| `cow/sad.png` | `bluma/sad.png` | same bytes |
+| `cow/sleeping.png` | `bluma/asleep.png` | same bytes |
+| `cow/streak.png` | `bluma/streak.png` | same bytes |
+| `cow/addon/bluma_celebrate.png` | `bluma/happy.png` | 256 px copy |
+| `cow/addon/bluma_sleeping.png` | `bluma/asleep.png` | 256 px copy |
 | `anki-tan/asleep-full.png` | `anki-tan/asleep.png` | same bytes |
 | `anki-tan/sad-full.png` | `anki-tan/sad.png` | same bytes |
 | `anki-tan/generated/frozen-full.png` | `anki-tan/frozen.png` | same bytes |
