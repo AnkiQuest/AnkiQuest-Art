@@ -188,8 +188,9 @@ The art is a matrix: companions by poses. The goal is a full matrix: every pose 
 ### Masters, archive and exported copies
 
 - Masters live only in AnkiQuest-Art, at `<companion folder>/<pose>.png`. A picture several poses share is named after its main pose (core, then extension, then moment picture), and `manifest.json` names it for the other poses. No two pictures in AnkiQuest-Art have the same bytes; `art-check` fails on a copy, in the archive too.
-- `archive/` in AnkiQuest-Art holds every picture that is not a current master: `archive/<companion>/` for masters that were replaced, redrawn or retired, and `archive/anki-tan-pack/` for Shigeyuki's source pack, next to its licence. Never delete a master or a picture that can't be regenerated: move it to the archive. The archive is never exported to a client.
-- A picture stays outside the archive only while something uses it: it is the master of a pose of a live or planned companion, or an exporter, the server or the website reads it. Everything else moves to the archive.
+- Keep original pictures, including retired masters and the individual pictures used to make review sheets. Move retired masters to `archive/<companion>/` in AnkiQuest-Art. Keep Shigeyuki's source pack next to its licence in `archive/anki-tan-pack/`. The archive is never exported to a client.
+- Generate composite review sheets for people to compare poses. Attach them to the review when needed and discard them afterwards. Remove committed review sheets from repositories and archives. Keep the source pictures, their licences and the generation and export records.
+- Keep a picture outside the archive while something uses it as a pose master or an input to an exporter, the server or the website.
 - Every exported copy (share cards, add-on, Android, gallery) is made by `tools/art-export` in AnkiQuest-Art and published in an AnkiQuest-Art release (`art-<N>`), with the masters, `manifest.json` and `poses.json`. No other repository commits a picture of a companion, generates copies itself or takes AnkiQuest-Art as a submodule.
 - Every repository that uses art pins one release in `ankiquest-art.json` (tag, Art commit, SHA-256 of each asset), downloads only the assets it needs and checks their SHA-256 before use; Nix builds read the hashes from that file. AnkiQuest-Sync updates the pin in every repository when AnkiQuest-Art publishes a release; never edit the file by hand.
 - The gallery (AnkiQuest.github.io) shows the matrix of all companions and poses, a page per companion with what it is missing and why, the licence of every picture, and the archive in a section of its own.
@@ -215,7 +216,7 @@ Mannered prose substitutes metaphor and flourish for direct statement. Instead o
 AnkiQuest-Art holds every companion picture: the masters, the archive, `manifest.json` (which file each pose uses, with framing, licence and credit), `poses.json` (every pose and its fallback) and `tools/` (`art-check` and `art-export`).
 
 - **Masters** are `<companion folder>/<pose>.png`. A picture several poses share is named after its main pose and listed for the others in `manifest.json`. Never two files with the same bytes, in the archive or not.
-- **Archive.** A picture nothing uses moves to `archive/<companion>/` with an entry in `manifest.json`'s `archive.retired` and in that folder's README (where it came from, SHA-256). Never delete a picture.
+- **Archive.** Move a retired original to `archive/<companion>/`. Record its source and SHA-256 in the folder's README and its entry in `manifest.json`'s `archive.retired`. Keep the individual pictures from a review sheet and discard the composite.
 - **Exports** are made only by `tools/art-export` and published by the release workflow as `art-<N>`. Never commit an exported copy.
 - **Checks to run** before pushing: `cargo run --locked --manifest-path tools/art-check/Cargo.toml -- .` and `cargo test` in each tool.
 - **Releases** reach the other repositories through AnkiQuest-Sync; a change here shows up there as a `chore(art): use AnkiQuest-Art <tag>` pull request.
