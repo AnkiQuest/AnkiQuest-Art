@@ -1,19 +1,19 @@
 # Quest-chan with glasses
 
-The [face studies](face-studies.png) compare the first face, round glasses
-and squared glasses. The squared frames, freckles and anime shading
+The [individual face studies](../../archive/quest-chan/found/README.md)
+show the first face, round glasses and squared glasses. The squared frames, freckles and anime shading
 supply the reference for the two sets. The chibi keeps the closed smile,
 large head and compact proportions of its first design.
 [Hill's design feedback](https://github.com/AnkiQuest/AnkiQuest-Art/pull/52#issuecomment-7311096475)
 
-| Form | Eight poses, including 64-pixel previews | Candidate prompts | Source and master hashes |
+| Form | Eight pose masters | Candidate prompts | Source and master hashes |
 | --- | --- | --- | --- |
-| Full-size | [Review sheet](full-review.png) | [Prompts](full-prompts.md) | [Measurements](full-measurements.json) |
-| Chibi | [Review sheet](chibi-review.png) | [Prompts](chibi-prompts.md) | [Measurements](chibi-measurements.json) |
+| Full-size | [Full-size drawings](../../quest-chan/) | [Prompts](full-prompts.md) | [Measurements](full-measurements.json) |
+| Chibi | [Chibi drawings](../../quest-chan/chibi/) | [Prompts](chibi-prompts.md) | [Measurements](chibi-measurements.json) |
 
 Happy walks with one hand raised. Hopeful kneels, holds an unfolded map
-in both hands and looks up. The [side-by-side comparison](happy-and-hopeful.png)
-shows both silhouettes on light and dark backgrounds and at 64 pixels.
+in both hands and looks up. Both silhouettes were checked on light and dark
+backgrounds and at 64 pixels.
 
 OpenAI's built-in image generation tool drew two candidates for each
 pose. It did not report a model identifier. The full-size headshot

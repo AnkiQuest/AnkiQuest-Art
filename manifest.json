@@ -2802,6 +2802,66 @@
         "origin": "ankiquest",
         "author": "AnkiQuest",
         "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "face",
+        "file": "archive/quest-chan/found/short-bob.png",
+        "replaced_by": "quest-chan/face.png",
+        "note": "Full-size face study with a short bob.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "face",
+        "file": "archive/quest-chan/found/high-bun-source.png",
+        "replaced_by": "quest-chan/face.png",
+        "note": "Full-size high-bun headshot used before framing the first face master.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "happy",
+        "file": "archive/quest-chan/found/standing-wave.png",
+        "replaced_by": "quest-chan/happy.png",
+        "note": "Standing-wave outfit study, shown alongside the walking wave.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan_chibi",
+        "pose": "face",
+        "file": "archive/quest-chan/found/chibi-open-smile.png",
+        "replaced_by": "quest-chan/chibi/face.png",
+        "note": "First chibi face study with an open smile.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "face",
+        "file": "archive/quest-chan/found/round-frames.png",
+        "replaced_by": "quest-chan/face.png",
+        "note": "Headshot study with round glasses and freckles.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
+      },
+      {
+        "companion": "quest_chan",
+        "pose": "face",
+        "file": "archive/quest-chan/found/squared-frames.png",
+        "replaced_by": "quest-chan/face.png",
+        "note": "Headshot study with squared glasses, freckles and anime shading.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later"
       }
     ],
     "pack": {

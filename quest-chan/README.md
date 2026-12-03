@@ -5,9 +5,7 @@ hair tied in a high bun. Two cream flashcards sit beside the bun. She
 wears an indigo neckerchief and carries a satchel. She walks and waves in
 her happy pose. In her hopeful pose she kneels and looks up from a map.
 
-The [pose sheet](../docs/quest-chan-glasses-2026-12/full-review.png)
-shows all eight core poses on both themes. The
-[generation record](../docs/quest-chan-glasses-2026-12/README.md) includes
+The [generation record](../docs/quest-chan-glasses-2026-12/README.md) includes
 the face studies, prompts, measurements and archived first designs.
 Her [chibi form](chibi/README.md) has its own headshot.
 

@@ -10,13 +10,14 @@ did not report a model identifier. Each figure was cropped to its visible
 silhouette and fitted inside a 1044-pixel square on a transparent
 1254 × 1254 canvas. The cleanup clears alpha values below 5.
 
-The [happy review sheet](happy-review.png) shows the standing and walking
-waves on both themes and at 64 pixels. The
+The [standing wave](../../quest-chan/found/standing-wave.png) and
+[walking wave](../../quest-chan/first-design/happy.png) were compared
+on both themes and at 64 pixels. The
 [prompts](happy-prompts.md) and [measurements](happy-measurements.json)
 record the two sources and the finished masters.
 
-The [core review sheet](review.png) shows all eight full-size poses on
-light and dark backgrounds, including a 64-pixel preview of each. The
+All [eight first-design poses](../../quest-chan/first-design/README.md)
+were checked on light and dark backgrounds and at 64 pixels. The
 sleeping pose uses the satchel for a pillow. The streak pose carries a
 small flame, and the frozen pose uses an icy-blue quilt. The other
 three drawings distinguish a missed day, a hopeful start and time away
