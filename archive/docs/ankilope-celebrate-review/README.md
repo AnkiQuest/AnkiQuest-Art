@@ -2,8 +2,9 @@
 
 The [Android export record](android-export.json) gives the checksums of the
 master and the 336-pixel WebP. The master with that SHA-256 is now
-`ankilope/happy.png`. A second export reproduced the WebP byte for byte. The Android exports were compared before and after reframing at 128
-and 64 pixels on light and dark backgrounds.
+`ankilope/happy.png`. A second export reproduced the WebP byte for byte.
+The Android exports were compared before and after reframing at 128 and 64
+pixels on light and dark backgrounds.
 
 Issue #88 asks for more room above the ear. The revised transparent 1254px
 master keeps Ankilope's joyful jumping pose, indigo scarf and satchel, blank
