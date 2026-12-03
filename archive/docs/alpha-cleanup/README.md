@@ -47,6 +47,11 @@ The [Android export record](android-exports.json) lists the master and
 WebP quality 88, full-quality alpha and method 6. A second export reproduced
 all five WebPs byte for byte. The Android exports were compared at 128 and
 64 pixels on light and dark backgrounds.
+The record keeps its original paths: `drawable` is the exported copy's path
+in AnkiQuest-Android, `master` the master's path in AnkiQuest-Server. The
+same masters, by SHA-256, are now `aki/comeback.png`, `aki/frozen.png`
+(`freeze_used`), `aki/streak_hot.png`, `aki/streak_blazing.png` and
+`aki/streak_legend.png`.
 
 Regenerate the matching Android WebPs with
 `cargo run -p ankiquest-xtask -- export-android-art <android-checkout>`.
