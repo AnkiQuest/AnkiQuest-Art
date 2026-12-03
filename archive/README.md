@@ -14,9 +14,6 @@ candidates that never became masters.
 - `aki/`, `ankilope/`: in `retired/` earlier versions of Aki's and
   Ankilope's masters, replaced in AnkiQuest-Server before the split; in
   `aki/found/` candidates that never became masters; see their READMEs.
-  Their Android review sheets and original checksums are listed under
-  [Aki](aki/README.md#android-review-sheets) and
-  [Ankilope](ankilope/README.md#android-review-sheets).
 - `anki-tan/`: in `retired/` Anki-tan's neglected pose before one
   headband star was unlit, her face with the tile cut away, and the
   generated chibi frozen bust; see its README. CC BY-SA 4.0 under its

@@ -45,9 +45,8 @@ changes no channel by more than 9/255. Hashes are in
 The [Android export record](android-exports.json) lists the master and
 336-pixel WebP checksums for all five poses. Android used a Lanczos resize,
 WebP quality 88, full-quality alpha and method 6. A second export reproduced
-all five WebPs byte for byte. The [Android review sheet](../../aki/reviews/alpha-cleanup-android.png)
-shows the exports before and after the cleanup at 128 and 64 pixels on light
-and dark backgrounds.
+all five WebPs byte for byte. The Android exports were compared at 128 and
+64 pixels on light and dark backgrounds.
 
 Regenerate the matching Android WebPs with
 `cargo run -p ankiquest-xtask -- export-android-art <android-checkout>`.

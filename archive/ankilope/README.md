@@ -46,12 +46,3 @@ bytes. Commits are AnkiQuest-Server's.
 The first open after a freeze now shows `ankilope/frozen.png`.
 
 SHA-256 `7c2db3d3ae078a5b46dbf85a66f789aaea307e90cfd5b7ad1c6c3bed4b4a8bd6`.
-
-## Android review sheets
-
-The [celebration sheet](reviews/celebrate-android.png) shows the Android WebP
-before and after reframing at 128 and 64 pixels on light and dark backgrounds.
-Its SHA-256 is `fc1d9e876198c28c583384db0f6ebfc6f1e0726c57660ab7b81252c16059f99f`.
-The original is in [AnkiQuest-Android](https://github.com/AnkiQuest/AnkiQuest-Android/blob/3746c9632552a2a5b2d450102f9fd3c5103f0e64/docs/development/ankiquest-ui/ankilope-celebrate/review.png).
-
-The [social pose sheet](../aki/reviews/social-android.png) includes both Ankilope and Aki.
