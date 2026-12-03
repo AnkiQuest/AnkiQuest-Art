@@ -110,7 +110,7 @@ const fn widget(name: &'static str, source: Source) -> Art {
     }
 }
 
-/// Every drawable uses the app’s resource name.
+/// Every Android drawable, by the app's resource name, and the picture it exports.
 pub const ART: &[Art] = &[
     widget("aki_face", pose("aki", "face")),
     widget("aki_sad", pose("aki", "sad")),

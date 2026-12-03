@@ -13,4 +13,4 @@ The repository licence applies.
 The appearance was approved in [the reviewed pull request](https://github.com/AnkiQuest/AnkiQuest-Desktop/pull/322#pullrequestreview-5919330018).
 The other contributor owns pose selection and unlock activation.
 
-[Generation record](../docs/cow-remaining-poses-2026-11/README.md) for the new full-body masters.
+[Generation record](../docs/bluma-remaining-poses-2026-11/README.md) for the new full-body masters.

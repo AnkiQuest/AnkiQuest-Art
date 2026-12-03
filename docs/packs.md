@@ -5,10 +5,6 @@ apps read. Every release publishes one pack per companion in
 [`companions.json`](../companions.json) and the release index
 `packs.json`, written by `art-export packs` (`tools/art-export/src/packs.rs`).
 
-Bluma's pack uses the ID `bluma` and the file name `pack-bluma.zip`.
-Art 20 and earlier releases that include her retain their original
-`pack-cow.zip` asset and checksum. [Bluma's path changes](../RENAMES.md#bluma).
-
 The apps draw companions only from packs: a new companion ships as a new
 pack, without an app update, and players can import packs of their own.
 No app has code for one companion.

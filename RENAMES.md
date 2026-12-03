@@ -141,7 +141,7 @@ one reads the kept file.
 
 `static/anki-tan/generated/README.md` and `static/cow/archive/README.md`
 described only those copies; their records are in the
-[archive README](archive/README.md), [Bluma’s README](bluma/README.md) and
+[archive README](archive/README.md), [Bluma's README](bluma/README.md) and
 [anki-tan/README.md](anki-tan/README.md).
 
 ## Deleted

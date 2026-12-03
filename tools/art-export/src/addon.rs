@@ -37,7 +37,7 @@ const fn picture(file: &'static str, source: Source) -> Picture {
     Picture { file, source }
 }
 
-/// Every picture uses the add-on’s file name.
+/// Every add-on picture, by the add-on's file name, and the pose it exports.
 pub const PICTURES: &[Picture] = &[
     // The faces the share card and the toolbar show.
     picture("aki_face.png", pose("aki", "face")),
