@@ -1,5 +1,10 @@
 # Ankilope celebration framing
 
+The [Android export record](android-export.json) gives the checksums of the
+master and the 336-pixel WebP. A second export reproduced the WebP byte for
+byte. The Android exports were compared before and after reframing at 128
+and 64 pixels on light and dark backgrounds.
+
 Issue #88 asks for more room above the ear. The revised transparent 1254px
 master keeps Ankilope's joyful jumping pose, indigo scarf and satchel, blank
 flashcards and confetti. At alpha above 16, the top margin grows from 6px to
@@ -13,11 +18,6 @@ the card PNG stays 512px and the desktop add-on PNG stays 256px, resized with
 Pillow's Lanczos filter and saved as optimized PNGs. Their decoded pixels match
 those resizes exactly; [export hashes](exports.json) record the files. Android
 uses the existing 336px WebP exporter.
-
-The [Android export record](android-export.json) gives the checksums of the
-master and the 336-pixel WebP. A second export reproduced the WebP byte for
-byte. The Android exports were compared before and after reframing at 128
-and 64 pixels on light and dark backgrounds.
 
 [Before/after](review.png) shows the PNGs at 128px and 64px on light and dark
 backgrounds. Both full-size composites were also inspected. See
