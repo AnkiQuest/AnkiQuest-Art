@@ -14,6 +14,9 @@ Pillow's Lanczos filter and saved as optimized PNGs. Their decoded pixels match
 those resizes exactly; [export hashes](exports.json) record the files. Android
 uses the existing 336px WebP exporter.
 
+The [Android export record](android-export.json) gives the checksums of the
+master and the 336-pixel WebP from the second export.
+
 [Before/after](review.png) shows the PNGs at 128px and 64px on light and dark
 backgrounds. Both full-size composites were also inspected. See
 [alpha bounds](measurements.json); very low-alpha pixels are reported separately

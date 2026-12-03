@@ -42,6 +42,9 @@ the high-five marks are unchanged. Compositing over white, dark and magenta
 changes no channel by more than 9/255. Hashes are in
 [measurements](measurements.json).
 
+The [Android export record](android-exports.json) lists the master and
+336-pixel WebP checksums for all five poses.
+
 Regenerate the matching Android WebPs with
 `cargo run -p ankiquest-xtask -- export-android-art <android-checkout>`.
 The remaining mascot parity, framing and canonical-source work stays in #88.
