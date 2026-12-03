@@ -10,8 +10,8 @@ All pixels above alpha 4 remain byte-for-byte unchanged. Dimensions remain
 1254 x 1254. Original generation prompts still describe the artwork; no new
 image was generated.
 
-[Before/after review](review.png) shows each pose at 128px and 64px on white and
-dark backgrounds. All five cleaned masters were also inspected at full size.
+Each pose was compared before and after the cleanup at 128px and 64px on white
+and dark backgrounds. All five cleaned masters were also inspected at full size.
 [Measurements](measurements.json) record source/output SHA-256 hashes and pixel
 counts. Compositing over white, dark and magenta changes no channel by more
 than 4/255. No erosion, color replacement or outline masking was applied.
