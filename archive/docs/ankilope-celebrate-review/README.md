@@ -15,7 +15,10 @@ those resizes exactly; [export hashes](exports.json) record the files. Android
 uses the existing 336px WebP exporter.
 
 The [Android export record](android-export.json) gives the checksums of the
-master and the 336-pixel WebP from the second export.
+master and the 336-pixel WebP. A second export reproduced the WebP byte for
+byte. The [Android review sheet](../../ankilope/reviews/celebrate-android.png)
+shows the WebP before and after reframing at 128 and 64 pixels on light and
+dark backgrounds.
 
 [Before/after](review.png) shows the PNGs at 128px and 64px on light and dark
 backgrounds. Both full-size composites were also inspected. See
