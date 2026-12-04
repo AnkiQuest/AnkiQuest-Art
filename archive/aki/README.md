@@ -69,3 +69,17 @@ bytes. Commits are AnkiQuest-Server's.
 | `cards/aki-freeze.png` | `assets/cards/aki-freeze.png` | `aki/frozen.png` | fa6198c3187400304e1b14e39053f4cb3d1ee9f0e652cbf21a8fd66cebd4add2 |
 | `cards/aki-streak.png` | `assets/cards/aki-streak.png` | `aki/streak.png` | 7229fd3013d6875dadf7f34ad9294e19de4ffcfeb52ec082ec5d7fa4ce24447f |
 | `cards/aki-winner.png` | `assets/cards/aki-winner.png` | `aki/winner.png` | 3e22b812d969b0039bb040a6651a9f8fa511e0c8d22c951f5bb1341609d200a3 |
+
+## Masters from before the alpha cleanup
+
+These five original PNGs supplied the before images for the comparison.
+The [measurements](../docs/alpha-cleanup/measurements.json) identify both
+versions. The originals came from [AnkiQuest-Desktop](https://github.com/AnkiQuest/AnkiQuest-Desktop/tree/9aaeeb9b93a08078b70d1c6fb3161de1fd13cf06/static/aki).
+
+| Pose | Original path | SHA-256 |
+|---|---|---|
+| [comeback](retired/comeback-before-alpha-cleanup.png) | `static/aki/comeback.png` | `ff14282ade34193baaf10fb75cc54ec5a76b1c057062ad31a7eae0b028eea296` |
+| [freeze_used](retired/freeze_used-before-alpha-cleanup.png) | `static/aki/freeze_used.png` | `6f351c85453aea401c08847dab808be972d4ced7986217e73ba5c06c793649df` |
+| [streak_hot](retired/streak_hot-before-alpha-cleanup.png) | `static/aki/streak_hot.png` | `594544b30daf41a04a68d4f01c7ed2365f18742ea15b12e03fb3609cf65313d7` |
+| [streak_blazing](retired/streak_blazing-before-alpha-cleanup.png) | `static/aki/streak_blazing.png` | `09f8402ad6d6262436af09a3acb5de0600357171d178d4bc23c6a255bb5552bc` |
+| [streak_legend](retired/streak_legend-before-alpha-cleanup.png) | `static/aki/streak_legend.png` | `ea99317528c0c63df7a7e60dda9a3b1b239e4e0cfeba7813a51bb63576854029` |

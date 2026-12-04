@@ -4,7 +4,7 @@ Anki-tan's `face` is the pack's app icon. `anki-tan/face.png` is that icon with 
 frame and the green grid behind her cut away. No pixel inside the mask
 changed.
 
-![Review on dark, grey, white and at 64 px](review.png)
+The face was checked on dark, grey and white backgrounds and at 64 pixels.
 
 | File | SHA-256 |
 |---|---|

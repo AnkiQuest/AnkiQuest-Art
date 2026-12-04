@@ -12,9 +12,7 @@ cleared. [Measurements](measurements.json) record the original and master
 SHA-256 hashes and bounds. The poses were compared with existing art at
 64 pixels on light and dark backgrounds.
 
-[Review sheet](../../archive/docs/anki-tan-remaining-poses-2026-11/review.png) compares
-the new masters with the previous art on both themes.
-[Mood progression](../../archive/docs/anki-tan-remaining-poses-2026-11/progression.png) shows each tier at 64 pixels.
+Each mood tier was also checked at 64 pixels.
 
 Anki-tan by Shigeyuki (https://www.patreon.com/Shigeyuki). These
 derivatives use CC BY-SA 4.0 under the [Anki-tan licence](../../anki-tan/LICENSE).

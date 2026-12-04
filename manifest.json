@@ -2562,6 +2562,81 @@
         "origin": "derivative",
         "author": "AnkiQuest, after Shigeyuki",
         "licence": "CC-BY-SA-4.0"
+      },
+      {
+        "companion": "aki",
+        "pose": "comeback",
+        "file": "archive/aki/retired/comeback-before-alpha-cleanup.png",
+        "replaced_by": "aki/comeback.png",
+        "note": "Original master used in the before-and-after comparison for the alpha cleanup.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later",
+        "source": {
+          "repo": "AnkiQuest/AnkiQuest-Desktop",
+          "commit": "9aaeeb9b93a08078b70d1c6fb3161de1fd13cf06",
+          "path": "static/aki/comeback.png"
+        }
+      },
+      {
+        "companion": "aki",
+        "pose": "freeze_used",
+        "file": "archive/aki/retired/freeze_used-before-alpha-cleanup.png",
+        "replaced_by": "aki/frozen.png",
+        "note": "Original master used in the before-and-after comparison for the alpha cleanup.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later",
+        "source": {
+          "repo": "AnkiQuest/AnkiQuest-Desktop",
+          "commit": "9aaeeb9b93a08078b70d1c6fb3161de1fd13cf06",
+          "path": "static/aki/freeze_used.png"
+        }
+      },
+      {
+        "companion": "aki",
+        "pose": "streak_hot",
+        "file": "archive/aki/retired/streak_hot-before-alpha-cleanup.png",
+        "replaced_by": "aki/streak_hot.png",
+        "note": "Original master used in the before-and-after comparison for the alpha cleanup.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later",
+        "source": {
+          "repo": "AnkiQuest/AnkiQuest-Desktop",
+          "commit": "9aaeeb9b93a08078b70d1c6fb3161de1fd13cf06",
+          "path": "static/aki/streak_hot.png"
+        }
+      },
+      {
+        "companion": "aki",
+        "pose": "streak_blazing",
+        "file": "archive/aki/retired/streak_blazing-before-alpha-cleanup.png",
+        "replaced_by": "aki/streak_blazing.png",
+        "note": "Original master used in the before-and-after comparison for the alpha cleanup.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later",
+        "source": {
+          "repo": "AnkiQuest/AnkiQuest-Desktop",
+          "commit": "9aaeeb9b93a08078b70d1c6fb3161de1fd13cf06",
+          "path": "static/aki/streak_blazing.png"
+        }
+      },
+      {
+        "companion": "aki",
+        "pose": "streak_legend",
+        "file": "archive/aki/retired/streak_legend-before-alpha-cleanup.png",
+        "replaced_by": "aki/streak_legend.png",
+        "note": "Original master used in the before-and-after comparison for the alpha cleanup.",
+        "origin": "ankiquest",
+        "author": "AnkiQuest",
+        "licence": "AGPL-3.0-or-later",
+        "source": {
+          "repo": "AnkiQuest/AnkiQuest-Desktop",
+          "commit": "9aaeeb9b93a08078b70d1c6fb3161de1fd13cf06",
+          "path": "static/aki/streak_legend.png"
+        }
       }
     ],
     "pack": {
