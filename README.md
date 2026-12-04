@@ -19,7 +19,7 @@ this repository, so no code repository checks in art.
 | [`quest-chan/chibi/`](quest-chan/chibi/README.md) | Quest-chan chibi's masters (companion id `quest_chan_chibi`). |
 | `duo/` | Pictures of more than one companion: `friends.png`, Aki and Ankilope. |
 | `archive/` | Pictures that are no longer masters; never exported to a client, released whole for the gallery ([README](archive/README.md)). |
-| `docs/` | Generation records, prompts, measurements and review sheets. |
+| `docs/` | Generation records, prompts and measurements. |
 | `companions.json` | The companions published as packs, with their names, in the apps' order ([Companion packs](docs/packs.md)). |
 | `manifest.json` | Every master (companion, pose, kind, framing, file, licence, origin and author), the core poses still missing, and what the archive holds. |
 | `poses.json` | Every slot a companion has: the core poses, extensions, moment pictures and launcher icons, each with its fallback, and the core poses' stopgap fallbacks; checked by `tools/art-check`. |
