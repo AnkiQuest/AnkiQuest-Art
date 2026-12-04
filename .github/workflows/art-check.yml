@@ -36,7 +36,7 @@ jobs:
       code: ${{ steps.changed.outputs.code }}
     steps:
       - id: changed
-        uses: AnkiQuest/AnkiQuest-Dev/.github/actions/code-changed@master
+        uses: AnkiQuest/Dev/.github/actions/code-changed@master
 
   art-check:
     needs: changes
@@ -73,14 +73,14 @@ jobs:
           cat "$RUNNER_TEMP/assets/SHA256SUMS"
 
   # zizmor's security audit of the workflows, with the rules in
-  # .github/zizmor.yml, in AnkiQuest-Dev's default shell. It reports as
+  # .github/zizmor.yml, in AnkiQuest/Dev's default shell. It reports as
   # `zizmor / check`.
   zizmor:
     needs: changes
     if: ${{ !cancelled() }}
-    uses: AnkiQuest/AnkiQuest-Dev/.github/workflows/nix-check.yml@master
+    uses: AnkiQuest/Dev/.github/workflows/nix-check.yml@master
     with:
-      flake: github:AnkiQuest/AnkiQuest-Dev
+      flake: github:AnkiQuest/Dev
       flake-check: false
       format: ""
       zizmor: true
