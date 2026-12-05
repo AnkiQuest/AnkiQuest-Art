@@ -12,7 +12,7 @@ on:
     paths:
       - aki/**
       - ankilope/**
-      - cow/**
+      - bluma/**
       - anki-tan/**
       - duo/**
       - archive/**

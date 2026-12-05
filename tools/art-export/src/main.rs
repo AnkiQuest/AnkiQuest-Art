@@ -81,7 +81,7 @@ mod tests {
     #[test]
     fn used_freezes_show_day_one() {
         let manifest = Manifest::read(&masters::root()).unwrap();
-        for companion in ["aki", "ankilope", "cow", "anki_tan"] {
+        for companion in ["aki", "ankilope", "bluma", "anki_tan"] {
             let frozen = manifest.master(companion, "frozen").unwrap();
             assert_eq!(
                 manifest.master(companion, "freeze_used"),

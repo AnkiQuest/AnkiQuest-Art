@@ -81,7 +81,7 @@ mod tests {
             Ok("duo/friends.png")
         );
         assert!(file(&manifest, pose("aki", "happy")).is_err());
-        assert!(file(&manifest, pose("cow", "sad")).is_err());
+        assert!(file(&manifest, pose("bluma", "sad")).is_err());
         assert!(file(&manifest, Source::Shared("trio")).is_err());
     }
 

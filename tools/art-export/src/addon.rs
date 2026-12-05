@@ -37,7 +37,7 @@ const fn picture(file: &'static str, source: Source) -> Picture {
     Picture { file, source }
 }
 
-/// Every picture. Names are the add-on's; `cow` is Bluma.
+/// Every add-on picture, by the add-on's file name, and the pose it exports.
 pub const PICTURES: &[Picture] = &[
     // The faces the share card and the toolbar show.
     picture("aki_face.png", pose("aki", "face")),
@@ -87,14 +87,14 @@ pub const PICTURES: &[Picture] = &[
     picture("art/anki_tan_hopeful.png", pose("anki_tan", "hopeful")),
     picture("art/anki_tan_neglected.png", pose("anki_tan", "neglected")),
     picture("art/anki_tan_streak.png", pose("anki_tan", "streak")),
-    picture("art/bluma_face.png", pose("cow", "face")),
-    picture("art/bluma_asleep.png", pose("cow", "asleep")),
-    picture("art/bluma_happy.png", pose("cow", "happy")),
-    picture("art/bluma_streak.png", pose("cow", "streak")),
-    picture("art/bluma_sad.png", pose("cow", "sad")),
-    picture("art/bluma_hopeful.png", pose("cow", "hopeful")),
-    picture("art/bluma_frozen.png", pose("cow", "frozen")),
-    picture("art/bluma_neglected.png", pose("cow", "neglected")),
+    picture("art/bluma_face.png", pose("bluma", "face")),
+    picture("art/bluma_asleep.png", pose("bluma", "asleep")),
+    picture("art/bluma_happy.png", pose("bluma", "happy")),
+    picture("art/bluma_streak.png", pose("bluma", "streak")),
+    picture("art/bluma_sad.png", pose("bluma", "sad")),
+    picture("art/bluma_hopeful.png", pose("bluma", "hopeful")),
+    picture("art/bluma_frozen.png", pose("bluma", "frozen")),
+    picture("art/bluma_neglected.png", pose("bluma", "neglected")),
     picture(
         "art/ankilope_deck_conquered.png",
         pose("ankilope", "deck_conquered"),
@@ -105,9 +105,9 @@ pub const PICTURES: &[Picture] = &[
     ),
     picture(
         "art/bluma_deck_conquered.png",
-        pose("cow", "deck_conquered"),
+        pose("bluma", "deck_conquered"),
     ),
-    picture("art/bluma_freeze_used.png", pose("cow", "freeze_used")),
+    picture("art/bluma_freeze_used.png", pose("bluma", "freeze_used")),
     picture(
         "art/anki_tan_deck_conquered.png",
         pose("anki_tan", "deck_conquered"),

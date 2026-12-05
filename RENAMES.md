@@ -9,6 +9,19 @@ Every file not listed keeps its path without the `static/` prefix:
 `static/aki/face.png` is `aki/face.png`. Pictures were moved, never
 edited: each one has the same bytes as before.
 
+## Bluma
+
+Bluma's companion ID is `bluma`. Her masters moved from `cow/` to
+`bluma/`, and her retired pictures from `archive/cow/` to
+`archive/bluma/`, retaining their original file names and image bytes.
+Generation records use the paths that were current when each picture was
+made. Their recorded SHA-256 hashes still identify the images.
+
+The current pack is `pack-bluma.zip`. Published releases keep their
+original asset names and hashes, including [Art 20's
+`pack-cow.zip`](https://github.com/AnkiQuest/AnkiQuest-Art/releases/download/art-20/pack-cow.zip).
+The six Android launcher drawables now use the `bluma_icon` prefix.
+
 ## Renamed in this repository
 
 A file several poses share is named after its main pose (core, then
@@ -115,20 +128,20 @@ one reads the kept file.
 | `static/anki-tan/archive/sad-full.png` | `anki-tan/sad.png` |
 | `static/anki-tan/generated/frozen-chibi.png` | `archive/anki-tan/retired/chibi-frozen-bust.png` |
 | `static/anki-tan/generated/frozen-full.png` | `anki-tan/frozen.png` |
-| `static/cow/archive/addon/bluma_celebrate.png` | `cow/happy.png` |
-| `static/cow/archive/addon/bluma_sleeping.png` | `cow/asleep.png` |
-| `static/cow/archive/celebrate.png` | `cow/happy.png` |
-| `static/cow/archive/face.png` | `cow/face.png` |
-| `static/cow/archive/frozen.png` | `cow/frozen.png` |
-| `static/cow/archive/hopeful.png` | `cow/hopeful.png` |
-| `static/cow/archive/neglected.png` | `cow/neglected.png` |
-| `static/cow/archive/sad.png` | `cow/sad.png` |
-| `static/cow/archive/sleeping.png` | `cow/asleep.png` |
-| `static/cow/archive/streak.png` | `cow/streak.png` |
+| `static/cow/archive/addon/bluma_celebrate.png` | `bluma/happy.png` |
+| `static/cow/archive/addon/bluma_sleeping.png` | `bluma/asleep.png` |
+| `static/cow/archive/celebrate.png` | `bluma/happy.png` |
+| `static/cow/archive/face.png` | `bluma/face.png` |
+| `static/cow/archive/frozen.png` | `bluma/frozen.png` |
+| `static/cow/archive/hopeful.png` | `bluma/hopeful.png` |
+| `static/cow/archive/neglected.png` | `bluma/neglected.png` |
+| `static/cow/archive/sad.png` | `bluma/sad.png` |
+| `static/cow/archive/sleeping.png` | `bluma/asleep.png` |
+| `static/cow/archive/streak.png` | `bluma/streak.png` |
 
 `static/anki-tan/generated/README.md` and `static/cow/archive/README.md`
 described only those copies; their records are in the
-[archive README](archive/README.md), [cow/README.md](cow/README.md) and
+[archive README](archive/README.md), [Bluma's README](bluma/README.md) and
 [anki-tan/README.md](anki-tan/README.md).
 
 ## Deleted

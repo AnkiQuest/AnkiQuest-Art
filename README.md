@@ -12,7 +12,7 @@ this repository, so no code repository checks in art.
 | Path | What |
 |---|---|
 | `aki/`, `ankilope/` | Aki's and Ankilope's masters. |
-| `cow/` | Bluma's masters (companion id `cow`). |
+| `bluma/` | Bluma's masters (companion id `bluma`). |
 | `anki-tan/` | Anki-tan's masters (companion id `anki_tan`). |
 | `anki-tan/chibi/` | Anki-tan chibi's masters (companion id `anki_tan_chibi`). |
 | `duo/` | Pictures of more than one companion: `friends.png`, Aki and Ankilope. |

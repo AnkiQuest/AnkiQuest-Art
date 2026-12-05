@@ -110,8 +110,7 @@ const fn widget(name: &'static str, source: Source) -> Art {
     }
 }
 
-/// Every drawable. Names are the app's; `cow` is Bluma, whose drawables
-/// are `bluma_*` except her launcher icons.
+/// Every Android drawable, by the app's resource name, and the picture it exports.
 pub const ART: &[Art] = &[
     widget("aki_face", pose("aki", "face")),
     widget("aki_sad", pose("aki", "sad")),
@@ -124,14 +123,14 @@ pub const ART: &[Art] = &[
     widget("ankilope_frozen", pose("ankilope", "frozen")),
     widget("ankilope_asleep", pose("ankilope", "asleep")),
     widget("ankilope_neglected", pose("ankilope", "neglected")),
-    widget("bluma_face", pose("cow", "face")),
-    widget("bluma_asleep", pose("cow", "asleep")),
-    widget("bluma_happy", pose("cow", "happy")),
-    widget("bluma_streak", pose("cow", "streak")),
-    widget("bluma_sad", pose("cow", "sad")),
-    widget("bluma_hopeful", pose("cow", "hopeful")),
-    widget("bluma_frozen", pose("cow", "frozen")),
-    widget("bluma_neglected", pose("cow", "neglected")),
+    widget("bluma_face", pose("bluma", "face")),
+    widget("bluma_asleep", pose("bluma", "asleep")),
+    widget("bluma_happy", pose("bluma", "happy")),
+    widget("bluma_streak", pose("bluma", "streak")),
+    widget("bluma_sad", pose("bluma", "sad")),
+    widget("bluma_hopeful", pose("bluma", "hopeful")),
+    widget("bluma_frozen", pose("bluma", "frozen")),
+    widget("bluma_neglected", pose("bluma", "neglected")),
     widget("aki_celebrate", pose("aki", "happy")),
     widget("aki_streak", pose("aki", "streak")),
     widget("ankilope_celebrate", pose("ankilope", "happy")),
@@ -154,7 +153,7 @@ pub const ART: &[Art] = &[
     widget("aki_streak_milestone", pose("aki", "streak_milestone")),
     widget("aki_freeze_used", pose("aki", "freeze_used")),
     widget("ankilope_freeze_used", pose("ankilope", "freeze_used")),
-    widget("bluma_freeze_used", pose("cow", "freeze_used")),
+    widget("bluma_freeze_used", pose("bluma", "freeze_used")),
     widget("anki_tan_freeze_used", pose("anki_tan", "freeze_used")),
     widget("aki_comeback", pose("aki", "comeback")),
     widget("aki_minimum", pose("aki", "minimum")),
@@ -167,7 +166,7 @@ pub const ART: &[Art] = &[
         pose("ankilope", "deck_conquered"),
         336,
     ),
-    art("bluma_deck_conquered", pose("cow", "deck_conquered"), 336),
+    art("bluma_deck_conquered", pose("bluma", "deck_conquered"), 336),
     art(
         "anki_tan_deck_conquered",
         pose("anki_tan", "deck_conquered"),
@@ -227,9 +226,9 @@ pub const ART: &[Art] = &[
     art("ankilope_icon", pose("ankilope", "face"), 432),
     art("ankilope_icon_frozen", pose("ankilope", "icon_frozen"), 432),
     bold_outline("ankilope_icon_mono", pose("ankilope", "face"), 432),
-    art("cow_icon", pose("cow", "face"), 432),
-    art("cow_icon_frozen", pose("cow", "icon_frozen"), 432),
-    bold_outline("cow_icon_mono", pose("cow", "face"), 432),
+    art("bluma_icon", pose("bluma", "face"), 432),
+    art("bluma_icon_frozen", pose("bluma", "icon_frozen"), 432),
+    bold_outline("bluma_icon_mono", pose("bluma", "face"), 432),
     art("ankilope_icon_happy", pose("ankilope", "icon_happy"), 432),
     art("ankilope_icon_sleepy", pose("ankilope", "icon_sleepy"), 432),
     art(
@@ -237,9 +236,9 @@ pub const ART: &[Art] = &[
         pose("ankilope", "icon_worried"),
         432,
     ),
-    art("cow_icon_happy", pose("cow", "icon_happy"), 432),
-    art("cow_icon_sleepy", pose("cow", "icon_sleepy"), 432),
-    art("cow_icon_worried", pose("cow", "icon_worried"), 432),
+    art("bluma_icon_happy", pose("bluma", "icon_happy"), 432),
+    art("bluma_icon_sleepy", pose("bluma", "icon_sleepy"), 432),
+    art("bluma_icon_worried", pose("bluma", "icon_worried"), 432),
 ];
 
 /// Writes every drawable into `res/drawable-nodpi`.
@@ -493,8 +492,12 @@ mod tests {
             "anki_tan_icon_mono",
             "ankilope_icon",
             "ankilope_icon_mono",
-            "cow_icon",
-            "cow_icon_mono",
+            "bluma_icon",
+            "bluma_icon_frozen",
+            "bluma_icon_happy",
+            "bluma_icon_mono",
+            "bluma_icon_sleepy",
+            "bluma_icon_worried",
         ] {
             let art = ART.iter().find(|art| art.name == name);
             assert!(art.is_some_and(|art| art.size == 432), "{name}");
